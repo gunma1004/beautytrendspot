@@ -1,0 +1,34 @@
+# 뷰티트렌드스팟 (beautytrendspot.com)
+
+> 스킨케어 루틴, 화장품 성분 조합, 바디·두피 케어, 피부 시술·관리 정보 10편 및 수도권 9개 지역 홈타이·테라피 안내를 제공하는 독립 뷰티 노트입니다.
+
+## 핵심 카테고리
+- [메인 홈](https://beautytrendspot.com/)
+- [스킨케어 루틴](https://beautytrendspot.com/skincare/)
+- [성분 조합](https://beautytrendspot.com/ingredients/)
+- [바디·두피](https://beautytrendspot.com/bodycare/)
+- [운영·편집 기준](https://beautytrendspot.com/about/)
+
+## 피부 시술·관리 가이드 (10편)
+- [리쥬란 힐러 시술 주기와 효과](https://beautytrendspot.com/%EB%A6%AC%EC%A5%AC%EB%9E%80-%ED%9E%90%EB%9F%AC-%EC%8B%9C%EC%88%A0-%EC%A3%BC%EA%B8%B0%EC%99%80-%ED%9A%A8%EA%B3%BC/): PN 성분 기반 리쥬란 힐러의 초기 시술 주기(2~3주 간격, 3~4회)와 유지 기준, 회차별 체감 변화, 엠보싱 회복 기간 및 주의사항을 정리했습니다.
+- [잡티 없애는 레이저 시술 추천](https://beautytrendspot.com/%EC%9E%A1%ED%8B%B0-%EC%97%86%EC%95%A0%EB%8A%94-%EB%A0%88%EC%9D%B4%EC%A0%80-%EC%8B%9C%EC%88%A0-%EC%B6%94%EC%B2%9C/): 표피 잡티·주근깨와 진피 기미·색소침착에 맞는 레이저 파장(532nm, 1064nm, 694nm, 피코초, IPL) 차이와 다운타임, 사후 관리 기준을 비교합니다.
+- [여드름 연고 종류와 바르는 법](https://beautytrendspot.com/%EC%97%AC%EB%93%9C%EB%A6%84-%EC%97%B0%EA%B3%A0-%EC%A2%85%EB%A5%98%EC%99%80-%EB%B0%94%EB%A5%B4%EB%8A%94-%EB%B2%95/): 살리실산·유황 같은 약국 일반의약품과 아다팔렌·벤조일퍼옥사이드·항생제 처방 연고의 역할 차이, 바르는 순서, 자극기 대처법, 탈색 주의사항을 정리했습니다.
+- [보습 앰플 사용법과 추천 제품](https://beautytrendspot.com/%EB%B3%B4%EC%8A%B5-%EC%95%B0%ED%94%8C-%EC%82%AC%EC%9A%A9%EB%B2%95%EA%B3%BC-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88/): 광고성 제품 나열 대신 히알루론산·판테놀·세라마이드·글리세린 등 보습 앰플 핵심 성분과 피부 타입별 추천 선택 기준, 바르는 순서, 레이어링 주의점을 정리했습니다.
+- [유분기 많은 피부를 위한 시술](https://beautytrendspot.com/%EC%9C%A0%EB%B6%84%EA%B8%B0-%EB%A7%8E%EC%9D%80-%ED%94%BC%EB%B6%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%8B%9C%EC%88%A0/): 과다 피지와 번들거림, 반복 여드름 고민을 위해 아쿠아필·카프리 레이저(1450nm)·골드PTT·아그네스·포텐자의 원리와 차이를 비교하고 시술 후 홈케어 기준을 안내합니다.
+- [입가 여드름 흉터 레이저 시술](https://beautytrendspot.com/%EC%9E%85%EA%B0%80-%EC%97%AC%EB%93%9C%EB%A6%84-%ED%9D%89%ED%84%B0-%EB%A0%88%EC%9D%B4%EC%A0%80-%EC%8B%9C%EC%88%A0/): 말하고 먹으며 움직임이 많은 입가 여드름 흉터를 롤링형·박스카·아이스픽 유형으로 나누고, 서브시전·프락셀·포텐자·TCA 크로스 등 단계별 접근과 회복 관리법을 정리했습니다.
+- [이마에 생긴 여드름 없애는 법](https://beautytrendspot.com/%EC%9D%B4%EB%A7%88%EC%97%90-%EC%83%9D%EA%B8%B4-%EC%97%AC%EB%93%9C%EB%A6%84-%EC%97%86%EC%95%A0%EB%8A%94-%EB%B2%95/): 이마 좁쌀(폐쇄성 면포), 붉은 염증 여드름, 가려움 동반 모낭염의 차이를 구분하고 앞머리·헤어제품 원인 제거부터 성분·연고 선택, 압출 금지 원칙까지 안내합니다.
+- [코 모공 축소 레이저 시술 주기](https://beautytrendspot.com/%EC%BD%94-%EB%AA%A8%EA%B3%B5-%EC%B6%95%EC%86%8C-%EB%A0%88%EC%9D%B4%EC%A0%80-%EC%8B%9C%EC%88%A0-%EC%A3%BC%EA%B8%B0/): 피지 과다형·탄력 저하형·흉터성 코 모공 유형별로 포텐자(니들 RF), 피코프락셀, CO₂ 프락셀의 원리·다운타임·시술 주기(3~4주~6주)와 현실적 기대치를 정리했습니다.
+- [피부과용 진정팩 종류와 사용법](https://beautytrendspot.com/%ED%94%BC%EB%B6%80%EA%B3%BC%EC%9A%A9-%EC%A7%84%EC%A0%95%ED%8C%A9-%EC%A2%85%EB%A5%98%EC%99%80-%EC%82%AC%EC%9A%A9%EB%B2%95/): 피부과 관리·레이저 시술 후 자주 쓰는 모델링팩, 하이드로겔, 바이오셀룰로오스, 크림 진정팩의 차이와 앰플 선도포 순서, 실패 없는 모델링팩 사용 팁, 주의사항을 정리했습니다.
+- [피부 과색소침착을 없애는 시술](https://beautytrendspot.com/%ED%94%BC%EB%B6%80-%EA%B3%BC%EC%83%89%EC%86%8C%EC%B9%A8%EC%B0%A9%EC%9D%84-%EC%97%86%EC%95%A0%EB%8A%94-%EC%8B%9C%EC%88%A0/): 여드름·상처·자극 뒤 남는 염증 후 과색소침착(PIH), 기미, 붉은 자국(PIE)을 구분해 피코토닝·일반 레이저토닝·제네시스토닝·미백 병행 기준과 악화 방지 수칙을 정리했습니다.
+
+## 홈타이·테라피 허브 (수도권 9개 지역)
+- [홈타이·테라피 허브](https://beautytrendspot.com/therapy/)
+- [서울 강남구](https://beautytrendspot.com/therapy/gangnam/): 강남역·신논현·역삼·삼성·선릉·청담·논현 권역 방문 홈케어 안내
+- [서울 강서구](https://beautytrendspot.com/therapy/gangseo/): 마곡·발산·화곡·까치산·등촌·염창·김포공항 인근 방문 홈케어 안내
+- [경기 수원시](https://beautytrendspot.com/therapy/suwon/): 인계동·수원역·영통·광교·권선·장안 권역 방문 홈케어 안내
+- [경기 김포시](https://beautytrendspot.com/therapy/gimpo/): 구래·장기·운양·사우·풍무·고촌 권역 방문 홈케어 안내
+- [경기 고양시](https://beautytrendspot.com/therapy/goyang/): 일산 라페스타·화정·백석·주엽·대화·삼송 권역 방문 홈케어 안내
+- [경기 안산시](https://beautytrendspot.com/therapy/ansan/): 중앙동·고잔·선부·본오·상록수·초지 권역 방문 홈케어 안내
+- [경기 평택시](https://beautytrendspot.com/therapy/pyeongtaek/): 평택역·송탄·고덕·비전동·소사벌 권역 방문 홈케어 안내
+- [경기 안양시](https://beautytrendspot.com/therapy/anyang/): 범계·평촌·안양역·인덕원·석수·관양 권역 방문 홈케어 안내
+- [경기 성남시](https://beautytrendspot.com/therapy/seongnam/): 분당 서현·정자·야탑·모란·판교·수진 권역 방문 홈케어 안내

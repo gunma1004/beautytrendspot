@@ -1,0 +1,42 @@
+# 뷰티트렌드스팟 (BeautyTrendSpot)
+
+> 스킨케어 루틴, 화장품 성분 조합, 바디·두피 관리, 피부 시술 기본 정보(리쥬란·잡티 레이저), 수도권 9개 지역 홈타이·테라피 안내를 정리하는 정적 웹 가이드입니다.
+
+- 사이트: https://beautytrendspot.com/
+- 최종 업데이트: 2026-12-31
+- 안내: 본 사이트의 뷰티·시술 콘텐츠는 일반적인 정보 제공 목적이며 의료 진단을 대신하지 않습니다.
+
+## 핵심 뷰티 가이드
+- [홈](https://beautytrendspot.com/): 전체 가이드 허브 및 이번 시즌 핵심 점검표
+- [스킨케어 루틴](https://beautytrendspot.com/skincare/): 아침·저녁 3단계 및 피부 타입별 조정 기준
+- [성분 조합표](https://beautytrendspot.com/ingredients/): 레티놀·비타민C·나이아신아마이드·AHA/BHA 배치 원칙
+- [바디·두피 케어](https://beautytrendspot.com/bodycare/): 겨울 건조 관리와 보습 타이밍
+- [운영·편집 기준](https://beautytrendspot.com/about/): 콘텐츠 작성 원칙 및 업체 표기 구분
+
+## 피부 시술 기본 정보
+- [리쥬란 힐러 시술 주기와 효과](https://beautytrendspot.com/%EB%A6%AC%EC%A5%AC%EB%9E%80-%ED%9E%90%EB%9F%AC-%EC%8B%9C%EC%88%A0-%EC%A3%BC%EA%B8%B0%EC%99%80-%ED%9A%A8%EA%B3%BC/): PN 성분, 2~4주 간격 3~4회 주기, 회복 타임라인
+- [잡티 없애는 레이저 비교](https://beautytrendspot.com/%EC%9E%A1%ED%8B%B0-%EC%97%86%EC%95%A0%EB%8A%94-%EB%A0%88%EC%9D%B4%EC%A0%80-%EC%8B%9C%EC%88%A0-%EC%B6%94%EC%B2%9C/): 기미·주근깨·잡티 차이 및 피코토닝·IPL 비교
+
+## 지역별 홈타이·테라피 안내 (9개 지역)
+- [홈타이·테라피 허브](https://beautytrendspot.com/therapy/)
+- [서울 강남구](https://beautytrendspot.com/therapy/gangnam/): 역삼 · 삼성 · 대치 · 신사 · 논현
+- [서울 강서구](https://beautytrendspot.com/therapy/gangseo/): 마곡 · 발산 · 화곡 · 가양 · 등촌
+- [경기 수원시](https://beautytrendspot.com/therapy/suwon/): 인계동 · 영통 · 광교 · 권선 · 장안
+- [경기 김포시](https://beautytrendspot.com/therapy/gimpo/): 구래 · 장기 · 운양 · 풍무 · 사우
+- [경기 고양시](https://beautytrendspot.com/therapy/goyang/): 일산동구 · 일산서구 · 화정 · 지축 · 삼송
+- [경기 안산시](https://beautytrendspot.com/therapy/ansan/): 중앙동 · 고잔 · 원곡 · 본오 · 상록
+- [경기 평택시](https://beautytrendspot.com/therapy/pyeongtaek/): 고덕 · 소사벌 · 비전 · 평택동 · 안중
+- [경기 안양시](https://beautytrendspot.com/therapy/anyang/): 평촌 · 범계 · 인덕원 · 관양 · 안양일번가
+- [경기 성남시](https://beautytrendspot.com/therapy/seongnam/): 분당 · 야탑 · 정자 · 금곡 · 수진
+
+## 안내·제휴 연락처
+- 오늘밤테라피: 0507-1280-3223
+- 주주테라피: 0507-1280-3193
+
+## 공통 코스 요금
+- 타이코스: 60분 60,000원 / 90분 80,000원 / 120분 100,000원
+- 전신아로마: 60분 70,000원 / 90분 90,000원 / 120분 110,000원
+- VIP 감성힐링코스: 60분 90,000원 / 90분 110,000원 / 120분 130,000원
+- VIP 스페셜코스: 60분 100,000원 / 90분 120,000원 / 120분 140,000원
+- VIP 프리미엄 코스: 150분(타이&아로마&풋코스) 160,000원
+- 한국인스웨디시: 60분 140,000원 / 90분 180,000원

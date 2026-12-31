@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="뷰티트렌드스팟">
+  <rect width="64" height="64" rx="16" fill="#7a4f38"/>
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#faf8f5" stroke-width="1.6" opacity="0.5"/>
+  <path d="M32 16 C32 16 20 30 20 38 A12 12 0 0 0 44 38 C44 30 32 16 32 16 Z" fill="#faf8f5" opacity="0.94"/>
+  <path d="M27.5 39 C27.5 42 29.5 44.5 32.5 44.5" fill="none" stroke="#7a4f38" stroke-width="2" stroke-linecap="round"/>
+</svg>

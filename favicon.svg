@@ -1,4 +1,5 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#2b2623" />
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#f3e8dd" font-family="Georgia, serif" font-size="26" font-weight="700">BT</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BeautyTrendSpot">
+  <rect width="64" height="64" rx="14" fill="#241e1a"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#9e6d53" stroke-width="1.5" opacity="0.7"/>
+  <text x="32" y="41" text-anchor="middle" fill="#f6efe7" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="-0.5">BT</text>
 </svg>

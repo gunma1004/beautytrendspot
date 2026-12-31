@@ -1,18 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://beautytrendspot.com/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/skincare/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/ingredients/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/bodycare/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/about/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/gangnam/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/gangseo/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/suwon/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/gimpo/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/goyang/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/ansan/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/pyeongtaek/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/anyang/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://beautytrendspot.com/therapy/seongnam/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://beautytrendspot.com/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
+  <url><loc>https://beautytrendspot.com/skincare/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+  <url><loc>https://beautytrendspot.com/ingredients/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+  <url><loc>https://beautytrendspot.com/bodycare/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+  <url><loc>https://beautytrendspot.com/%EB%A6%AC%EC%A5%AC%EB%9E%80-%ED%9E%90%EB%9F%AC-%EC%8B%9C%EC%88%A0-%EC%A3%BC%EA%B8%B0%EC%99%80-%ED%9A%A8%EA%B3%BC/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+  <url><loc>https://beautytrendspot.com/%EC%9E%A1%ED%8B%B0-%EC%97%86%EC%95%A0%EB%8A%94-%EB%A0%88%EC%9D%B4%EC%A0%80-%EC%8B%9C%EC%88%A0-%EC%B6%94%EC%B2%9C/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+  <url><loc>https://beautytrendspot.com/about/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/gangnam/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/gangseo/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/suwon/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/gimpo/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/goyang/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/ansan/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/pyeongtaek/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/anyang/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://beautytrendspot.com/therapy/seongnam/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
 </urlset>
